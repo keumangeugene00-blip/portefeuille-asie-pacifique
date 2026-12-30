@@ -1,0 +1,28 @@
+# Bibliothèques du projet (testé avec Python 3.13)
+# Installation : python -m pip install -r requirements.txt
+
+# données et calculs
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+yfinance==1.7.0
+
+# graphiques du notebook
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# tableau de bord (python -m dashboard)
+dash==4.4.1
+dash-mantine-components==2.8.0
+dash-ag-grid==35.3.0
+plotly==7.1.0
+
+# exécution interactive et automatisée des notebooks
+ipykernel==7.4.0
+nbformat==5.11.1
+jupyterlab==4.6.6
+nbconvert==7.17.2
+
+# tests
+pytest==9.2.0
